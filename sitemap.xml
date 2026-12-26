@@ -4,23 +4,3 @@
     <loc>https://free-pdf-tools.github.io/free-pdf-tools/sitemap.xml</loc>
   </sitemap>
 </sitemapindex>
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://free-pdf-tools.github.io/free-pdf-tools/</loc>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://free-pdf-tools.github.io/free-pdf-tools/merge.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://free-pdf-tools.github.io/free-pdf-tools/split.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://free-pdf-tools.github.io/free-pdf-tools/compress.html</loc>
-    <priority>0.8</priority>
-  </url>
-</urlset>
-
